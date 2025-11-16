@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript</title>
+    <link rel="stylesheet" href="staticJs.css">
+</head>
+<body>
+    <div class="main-con">
+        <div>
+            <h1 class="main-head">JS Basics</h1>
+            <h3>Functions, Events & More</h3>
+            <p class="desc">Learn the fundamentals of JavaScript to add interactivity to your site, covering varaibles, functions, working with the DOM, and heandling events.</p>
+        </div>
+        <div>
+            <img src="js-logo.jpg" class="image">
+        </div>
+    </div><hr><br><br>
+    <div class="con-2">
+        <div class="examples">
+            <div class="exam-con">
+                <h1 class="main-con">Variables</h1>
+                <p class="desc">Variables containers for data.</p>
+                <div class="example">
+                    <p><b>let</b> mesage = 'Hello';</p>
+                    <p><b>Const</b> p1 = 3.14;</p>
+                    <p><b>var</b> count = 0;</p>  
+                </div>
+            </div>
+            <div class="exam-con">
+                <h1 class="main-con">Functions</h1>
+                <p class="desc">Functions: Uses of code.</p>
+                <div class="example">
+                    <p class="exam-lines"><b>let</b> mesage = 'Hello';</p>
+                    <p class="exam-lines"><b>Const</b> p1 = 3.14;</p>
+                    <p class="exam-lines"><b>var</b> count = 0;</p>
+                </div>
+            </div>
+        </div>
+        <div class="examples">
+            <div class="exam-con">
+                <h1 class="main-con">DOM Manipulations</h1>
+                <p class="desc">Modifying HTML elements with JavaScript.</p>
+                <div class="example">
+                    <p>&lt;h2 id = "title"&gt; Old Title &lt;/h2&gt;</p>
+                    &lt; script &gt;
+                    document.getElementById("title").<br><br>textContent = "New Title from JS!";
+                    &lt; /script &gt;
+  
+                </div>
+            </div>
+            <div class="exam-con">
+                <h1 class="main-con">Events</h1>
+                <p class="desc">Setting up event-driven actions like 'click' or 'mouseover'.</p>
+                <div class="example">
+                    <p>
+                        &lt; button id="myBtn"&gt; Click Me &lt;/button&gt; <br><br>
+                        document.getElementById("myBtn").<br>addEventListener("click", function() {<br>
+                        &nbsp;&nbsp; alert("Button Clicked!");<br>
+                        });
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div><br>
+    <a href="http://127.0.0.1:5500/staticWebsite.html">
+        <button class="btn">Back</button>
+    </a>
+</body>
+</html>

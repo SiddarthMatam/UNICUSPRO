@@ -1,0 +1,48 @@
+body{
+    margin:15px;
+    background-color:rgb(224, 238, 250);
+}
+
+.con-2{
+    background-color:#fff;
+    padding:15px;
+}
+
+.examples{
+    display:flex;
+}
+.example{
+    border: 2px solid #efeded;
+    padding:10px;
+}
+
+.exam-con{
+    margin:20px;
+}
+
+.image{
+    height:150px;
+    width:350px;
+    padding-top:15px;
+    padding-left:100px;
+    padding-bottom:15px;
+}
+
+.main-con{
+    display:flex;
+}
+
+.btn{
+    color:#2babfa;
+    background-color: #000;
+    padding:15px;
+    border-radius:7px;
+    border:none;
+}
+
+.btn:hover{
+    background-color: #2babfa;
+    color:#000;
+    font-weight:bold;
+    box-shadow:#000 2px 2px 10px;
+}
